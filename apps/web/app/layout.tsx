@@ -16,10 +16,11 @@ export default function RootLayout({
         {children}
         <Script
           src="https://chattermate.ai/widget/v1/loader.js"
-          data-agent="agt_7c3d2dfc95e710f88be82ac"
+          data-agent="agt_7c3cd2dfc95e710f88be82ac"
           strategy="afterInteractive"
         />
       </body>
     </html>
   );
+}
 }
